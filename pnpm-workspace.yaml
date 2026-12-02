@@ -1,0 +1,5 @@
+packages:
+  - "packages/*"
+  - "functions"
+  - "src"
+  - "e2e"
